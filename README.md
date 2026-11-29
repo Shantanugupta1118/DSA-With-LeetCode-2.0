@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3286-find-a-safe-walk-through-a-grid) |
