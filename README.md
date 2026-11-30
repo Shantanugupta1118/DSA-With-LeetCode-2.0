@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1288-remove-covered-intervals](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0645-set-mismatch](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0645-set-mismatch) |
 | [1096-brace-expansion-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -525,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0069-sqrtx) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
