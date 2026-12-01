@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1510-stone-game-iv) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -531,4 +535,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1357-apply-discount-every-n-orders) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
