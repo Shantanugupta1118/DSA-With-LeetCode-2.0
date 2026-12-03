@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0054-spiral-matrix) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0015-3sum) |
 | [0164-maximum-gap](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0628-maximum-product-of-three-numbers) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0015-3sum) |
 | [0287-find-the-duplicate-number](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0287-find-the-duplicate-number) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3534-path-existence-queries-in-a-graph-ii) |
