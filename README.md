@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0724-find-pivot-index) |
 | [1140-stone-game-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0867-transpose-matrix) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0713-subarray-product-less-than-k) |
 | [1201-ugly-number-iii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0713-subarray-product-less-than-k) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
