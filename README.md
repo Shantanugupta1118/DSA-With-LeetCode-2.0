@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2029-stone-game-ix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2029-stone-game-ix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1386-cinema-seat-allocation](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2295-replace-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -440,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0867-transpose-matrix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3498-reverse-degree-of-a-string) |
