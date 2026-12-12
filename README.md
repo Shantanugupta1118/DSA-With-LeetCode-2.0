@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0704-binary-search](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0877-stone-game) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1021-remove-outermost-parentheses) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Game Theory
 |  |
