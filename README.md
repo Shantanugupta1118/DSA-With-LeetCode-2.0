@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1510-stone-game-iv](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2295-replace-elements-in-an-array) |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1301-number-of-paths-with-max-score](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1301-number-of-paths-with-max-score) |
 | [1572-matrix-diagonal-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3286-find-a-safe-walk-through-a-grid) |
