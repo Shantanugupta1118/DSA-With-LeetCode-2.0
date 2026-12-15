@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1991-find-the-middle-index-in-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1301-number-of-paths-with-max-score](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1301-number-of-paths-with-max-score) |
 | [1572-matrix-diagonal-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -407,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2685-count-the-number-of-complete-components) |
