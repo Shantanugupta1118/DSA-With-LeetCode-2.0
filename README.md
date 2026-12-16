@@ -421,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0015-3sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0015-3sum) |
 | [0287-find-the-duplicate-number](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0287-find-the-duplicate-number) |
+| [0876-middle-of-the-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0876-middle-of-the-linked-list) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -613,4 +614,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
