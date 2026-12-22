@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0115-distinct-subsequences) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1140-stone-game-ii) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1254-number-of-closed-islands) |
@@ -536,11 +538,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Recursion
 |  |
@@ -629,4 +633,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0206-reverse-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0876-middle-of-the-linked-list) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
