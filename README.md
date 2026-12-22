@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1254-number-of-closed-islands) |
@@ -533,10 +535,12 @@ A collection of LeetCode questions to ace the coding interview!
 ## Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Recursion
 |  |
