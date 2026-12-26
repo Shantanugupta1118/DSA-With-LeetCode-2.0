@@ -336,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1202-smallest-string-with-swaps) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
