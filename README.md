@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0142-linked-list-cycle-ii) |
+| [0208-implement-trie-prefix-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0208-implement-trie-prefix-tree) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0560-subarray-sum-equals-k) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0115-distinct-subsequences) |
+| [0208-implement-trie-prefix-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0208-implement-trie-prefix-tree) |
 | [0678-valid-parenthesis-string](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0208-implement-trie-prefix-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1357-apply-discount-every-n-orders) |
 ## Least Common Multiple
 |  |
@@ -659,4 +662,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
