@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0074-search-a-2d-matrix](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0074-search-a-2d-matrix) |
 | [0164-maximum-gap](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0164-maximum-gap) |
 | [0209-minimum-size-subarray-sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0209-minimum-size-subarray-sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Divide and Conquer
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0215-kth-largest-element-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0015-3sum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0015-3sum) |
 | [0164-maximum-gap](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0164-maximum-gap) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0645-set-mismatch) |
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0239-sliding-window-maximum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -666,4 +670,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0208-implement-trie-prefix-tree) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shantanugupta1118/DSA-With-LeetCode-2.0/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
